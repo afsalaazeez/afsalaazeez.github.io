@@ -33,6 +33,15 @@ export const projects: Project[] = [
     href: 'https://github.com/zencodelab/DTwin',
   },
   {
+    id: 'p-fairline',
+    kicker: 'Personal Project · iGaming',
+    title: 'Fairline — Play-Money iGaming Platform Core',
+    tags: ['TypeScript', 'Node.js', 'Fastify', 'PostgreSQL', 'React', 'Docker'],
+    description:
+      'The core of an online casino, on play money only: a double-entry, append-only wallet ledger with idempotent transactions, where PostgreSQL itself rejects an unbalanced transaction, a ledger edit or a negative balance. Three provably fair games (dice, a live multiplayer crash game over WebSocket, and a slot) whose results can be recomputed in the browser, responsible-gaming limits and self-exclusion, a welcome bonus with wagering, and an operator back office with GGR/NGR, per-game RTP and ledger reconciliation. Tested against a real Postgres. No real money, no licence, no real players. Personal project, built with Claude Code.',
+    href: 'https://github.com/zencodelab/igame',
+  },
+  {
     id: 'p-rag',
     kicker: 'Project · RAG with Access Control',
     title: 'GovShield — Local RAG Portal',

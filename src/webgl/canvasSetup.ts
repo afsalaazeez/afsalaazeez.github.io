@@ -51,6 +51,7 @@ export function initCarWorld(container: HTMLDivElement): () => void {
     { id: 'skills',   label: 'SKILLS',       color: 0x4f8bff },
     { id: 'p-markaba', label: 'Markaba AI',  color: 0xffb020 },
     { id: 'p-dtwin',  label: 'DTwin',        color: 0x4f8bff },
+    { id: 'p-fairline', label: 'Fairline',   color: 0xff3df0 },
     { id: 'p-rag',    label: 'GovShield',    color: 0x00ffa3 },
     { id: 'p-agent',  label: 'TaskEngine',   color: 0x7f00ff },
     { id: 'p-vision', label: 'MehvishLog',   color: 0x00ffa3 },
